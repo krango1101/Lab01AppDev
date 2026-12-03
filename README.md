@@ -1,1 +1,21 @@
-# Lab01AppDev
+# PlantPal
+
+PlantPal is a simple plant-care application that helps users monitor soil moisture readings and identify plants that need attention.
+
+## Target Users
+
+- Home gardeners who want an easy way to track indoor plants
+- Beginner plant owners who need clear watering guidance
+- Small plant collections that need quick moisture checks
+
+## Main Features
+
+1. **Plant moisture tracking** – Stores moisture readings for each plant.
+2. **Dry-soil detection** – Identifies plants with moisture below 30%.
+3. **Numbered plant list** – Displays plants clearly in a simple, easy-to-read list.
+
+## Team Roles
+
+- **Project Lead** – Coordinates the team and ensures project requirements are met.
+- **Developer/Tester** – Implements and maintains the application code.
+- **Documentation Lead** – Tests features and maintains the README and project documentation.

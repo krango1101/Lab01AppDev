@@ -1,6 +1,6 @@
-# PlantPal
+# Botanica
 
-PlantPal is a simple plant-care application that helps users monitor soil moisture readings and identify plants that need attention.
+Botanica is a simple plant-care application that helps users monitor soil moisture readings and identify plants that need attention.
 
 ## Target Users
 

@@ -22,4 +22,4 @@ Botanica is a simple plant-care application that helps users monitor soil moistu
 
 ## Figma Prototype
 
-[View Figma]https://www.figma.com/design/D9KRz2keK1h7tt1zcs1J8V/Botanica?node-id=0-1&t=7RGLcUbPoACyMPgw-1
+Link: [https://www.figma.com/design/D9KRz2keK1h7tt1zcs1J8V/Botanica?node-id=0-1&t=7RGLcUbPoACyMPgw-1](https://www.figma.com/design/D9KRz2keK1h7tt1zcs1J8V/Botanica?node-id=0-1&t=7RGLcUbPoACyMPgw-1)

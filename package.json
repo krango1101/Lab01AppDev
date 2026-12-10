@@ -1,0 +1,21 @@
+{
+  "name": "lab01appdev-1",
+  "version": "1.0.0",
+  "description": "Botanica is a simple plant-care application that helps users monitor soil moisture readings and identify plants that need attention.",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/krango1101/Lab01AppDev.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/krango1101/Lab01AppDev/issues"
+  },
+  "homepage": "https://github.com/krango1101/Lab01AppDev#readme"
+}
